@@ -1,0 +1,19 @@
+{
+    "name": "router-types-repro",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "@types/bun": "latest",
+        "@vitejs/plugin-vue": "^6.0.6",
+        "@vue/tsconfig": "^0.9.1",
+        "vite": "^8.0.10"
+    },
+    "dependencies": {
+        "typescript": "^6",
+        "vue": "^3.5.33",
+        "vue-router": "^5.0.6"
+    }
+}
